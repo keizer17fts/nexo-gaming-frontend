@@ -1,0 +1,165 @@
+.lux-chart-bars {
+  display: flex;
+  align-items: end;
+  gap: 10px;
+  height: 270px;
+  padding: 28px 2px 0;
+  overflow-x: auto;
+}
+.lux-chart-bar-item {
+  min-width: 56px;
+  flex: 1;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  text-align: center;
+}
+.lux-chart-bar-item small {
+  font-size: 11px;
+  color: #c9ba9e;
+  white-space: nowrap;
+}
+.lux-chart-bar-number {
+  font-size: 10px;
+  color: #e0c18a;
+  white-space: nowrap;
+}
+.lux-chart-bar-track {
+  height: 190px;
+  width: 72%;
+  min-width: 24px;
+  display: flex;
+  align-items: end;
+  background: rgba(255, 255, 255, 0.035);
+  border-radius: 6px 6px 0 0;
+}
+.lux-chart-bar-fill {
+  width: 100%;
+  background: linear-gradient(180deg, #e3c487, #987444);
+  border-radius: 5px 5px 0 0;
+  transition: height 0.25s;
+}
+.lux-chart-ranking-track {
+  height: 9px;
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 10px;
+  overflow: hidden;
+}
+.lux-chart-ranking-track > div {
+  height: 100%;
+  background: linear-gradient(90deg, #9b7740, #e2c17f);
+  border-radius: 10px;
+}
+.lux-chart-category {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+.lux-chart-donut {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+.lux-chart-donut > div {
+  width: 105px;
+  height: 105px;
+  border-radius: 50%;
+  background: #211e1a;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.lux-chart-donut strong {
+  font-size: 26px;
+  color: #e0c18a;
+}
+.lux-chart-donut small {
+  font-size: 11px;
+}
+.lux-chart-legend {
+  flex: 1;
+  min-width: 175px;
+}
+.lux-chart-dot {
+  display: inline-block;
+  height: 12px;
+  width: 12px;
+  border-radius: 3px;
+  flex-shrink: 0;
+}
+.lux-inventory-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+.lux-inventory-stat {
+  border: 1px solid rgba(220, 187, 123, 0.25);
+  border-radius: 10px;
+  padding: 16px 8px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.lux-inventory-stat i {
+  font-size: 20px;
+  color: #c8a65a;
+}
+.lux-inventory-stat strong {
+  font-size: 24px;
+}
+.lux-inventory-stat span {
+  font-size: 11px;
+  color: #c9ba9e;
+}
+@media (max-width: 500px) {
+  .lux-inventory-stats {
+    grid-template-columns: 1fr;
+  }
+  .lux-chart-category {
+    justify-content: center;
+  }
+}
+
+/* Diferenciar ingresos y categorías con contraste real entre series. */
+.lux-chart-category {
+  gap: clamp(18px, 3vw, 34px);
+}
+.lux-chart-donut {
+  box-shadow: 0 0 0 1px rgba(236, 220, 187, 0.13);
+}
+.lux-chart-donut > div {
+  background: #14161c;
+}
+.lux-chart-dot {
+  min-width: 13px;
+  min-height: 13px;
+  border-radius: 4px;
+}
+.lux-chart-legend .d-flex {
+  padding: 6px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+}
+.lux-chart-bars {
+  min-height: 265px;
+}
+.lux-chart-bar-fill {
+  background: linear-gradient(180deg, #d2b577, #8f6a38);
+}
+.lux-chart-bar-track {
+  width: min(72%, 82px);
+  min-width: 38px;
+}
+.lux-chart-bar-item {
+  min-width: 72px;
+}
+.lux-chart-bar-number {
+  font-size: 12px;
+}

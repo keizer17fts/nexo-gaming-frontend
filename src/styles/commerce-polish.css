@@ -1,0 +1,311 @@
+/* Ajustes de catálogo, detalle y administración; sin alterar la identidad de Maison Luxury. */
+.catalogo-busqueda {
+  position: relative;
+  max-width: 100%;
+}
+.catalogo-busqueda > .bi {
+  position: absolute;
+  top: 50%;
+  left: 1rem;
+  transform: translateY(-50%);
+  color: #d6b871;
+  pointer-events: none;
+}
+.catalogo-busqueda input {
+  padding-left: 2.65rem;
+  min-height: 48px;
+  background: rgba(12, 12, 15, 0.9);
+  border: 1px solid rgba(212, 175, 55, 0.5);
+  color: #f8f1e7;
+}
+.catalogo-busqueda input:focus {
+  background: #151414;
+  border-color: #d6b871;
+  color: #fff;
+  box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.13);
+}
+.catalogo-busqueda input::placeholder {
+  color: #c9bcab;
+  opacity: 1;
+}
+.catalogo-cargando {
+  min-height: 240px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  color: #e7d6ac;
+  text-align: center;
+}
+.catalogo-grid > div {
+  display: flex;
+  min-width: 0;
+}
+.catalogo-grid .tarjeta-producto-uniforme {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+.catalogo-grid .tarjeta-producto-uniforme .card-body {
+  flex: 1;
+  gap: 1rem;
+}
+.catalogo-grid .tarjeta-producto-uniforme .card-title {
+  line-height: 1.35;
+  min-height: 2.7em;
+  overflow-wrap: anywhere;
+}
+.catalogo-grid .tarjeta-producto-uniforme .card-brand {
+  min-height: 1.4em;
+}
+.catalogo-grid .tarjeta-producto-uniforme .mood-chip-list {
+  min-height: 1.75rem;
+}
+.catalogo-grid .tarjeta-producto-uniforme .card-img-wrapper {
+  flex: 0 0 auto;
+}
+.catalogo-grid .tarjeta-producto-uniforme .btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+.detalle-relacionados {
+  position: relative;
+  isolation: isolate;
+}
+.detalle-relacionados .card-img-top {
+  object-fit: cover;
+}
+#reviewsProducto .review-card {
+  height: 100%;
+  overflow-wrap: anywhere;
+}
+#reviewsProducto .review-card p {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+#piramideProducto .piramide-etapa-card {
+  height: 100%;
+}
+#piramideProducto .piramide-etapa-img {
+  max-width: 100%;
+}
+@media (max-width: 991.98px) {
+  .catalogo-grid .tarjeta-producto-uniforme .card-title {
+    min-height: 0;
+  }
+}
+@media (max-width: 575.98px) {
+  .catalogo-cargando {
+    min-height: 160px;
+    flex-direction: column;
+  }
+  .catalogo-grid .tarjeta-producto-uniforme {
+    max-width: 430px;
+    margin-inline: auto;
+  }
+  .catalogo-grid .tarjeta-producto-uniforme .card-img-wrapper {
+    max-width: calc(100% - 32px);
+  }
+  #heroProducto .hero-producto--fallback {
+    padding-inline: 1rem;
+  }
+  #piramideProducto .piramide-section,
+  #reviewsProducto .reviews-section {
+    padding-inline: 0.25rem;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .catalogo-grid .luxury-card:hover {
+    transform: none;
+  }
+}
+
+/* Skeletons premium: mantienen la estética Luxury durante la carga. */
+@keyframes luxurySkeletonShimmer {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+.luxury-skeleton-line,
+.luxury-skeleton-frame {
+  display: block;
+  border-radius: 10px;
+  background: linear-gradient(
+    90deg,
+    rgba(48, 38, 24, 0.88) 0%,
+    rgba(86, 69, 42, 0.96) 35%,
+    rgba(151, 118, 65, 0.55) 50%,
+    rgba(86, 69, 42, 0.96) 65%,
+    rgba(48, 38, 24, 0.88) 100%
+  );
+  background-size: 220% 100%;
+  animation: luxurySkeletonShimmer 1.85s ease-in-out infinite;
+}
+
+.luxury-skeleton-panel {
+  border: 1px solid rgba(212, 175, 55, 0.18);
+  background: rgba(12, 11, 14, 0.82);
+  box-shadow: 0 18px 48px rgba(0, 0, 0, 0.22);
+}
+
+.catalogo-skeleton .skeleton-resultados {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+.luxury-skeleton-card {
+  overflow: hidden;
+}
+.luxury-skeleton-badges {
+  display: flex;
+  justify-content: space-between;
+  padding: 1rem 1rem 0;
+  gap: 0.75rem;
+}
+.luxury-skeleton-media {
+  min-height: 260px;
+  padding: 1.1rem 1.1rem 0;
+}
+.luxury-skeleton-product-image {
+  width: 100%;
+  height: 250px;
+  border-radius: 20px;
+}
+
+.detalle-skeleton-hero {
+  padding: 1.5rem 0 2rem;
+}
+.luxury-skeleton-hero-media {
+  min-height: 100%;
+  padding: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.luxury-skeleton-bottle {
+  width: min(100%, 360px);
+  height: 460px;
+  border-radius: 28px;
+}
+
+.luxury-skeleton-table th,
+.luxury-skeleton-table td {
+  border-color: rgba(212, 175, 55, 0.08);
+}
+.luxury-skeleton-table-wrap {
+  overflow: hidden;
+}
+
+@media (max-width: 575.98px) {
+  .catalogo-skeleton .skeleton-resultados {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .luxury-skeleton-media {
+    min-height: 220px;
+  }
+  .luxury-skeleton-product-image {
+    height: 210px;
+  }
+  .luxury-skeleton-bottle {
+    height: 340px;
+  }
+}
+
+/* Clasificación por intensidad: acentos distintos sin perder el diseño oscuro. */
+.categoria-card {
+  position: relative;
+  overflow: hidden;
+}
+.categoria-card::before {
+  content: "";
+  height: 4px;
+  position: absolute;
+  z-index: 2;
+  inset: 0 0 auto;
+  background: var(--categoria-acento, #c5a160);
+}
+.categoria-card .card-title {
+  color: var(--categoria-acento, #dfc17d);
+}
+.categoria-card .btn-luxury {
+  border-color: var(--categoria-acento, #c5a160);
+}
+.categoria-card--intensos {
+  --categoria-acento: #de956c;
+}
+.categoria-card--ligeros {
+  --categoria-acento: #88b9b4;
+}
+.categoria-card--moderados {
+  --categoria-acento: #cab27d;
+}
+
+/* Las animaciones de carga respetan la preferencia de movimiento reducido. */
+@media (prefers-reduced-motion: reduce) {
+  .luxury-skeleton-line,
+  .luxury-skeleton-frame {
+    animation: none !important;
+    background-position: center;
+  }
+}
+
+/* Contraste constante para títulos sobre mármol claro o fondos fotográficos. */
+.detalle-relacionados .detalle-relacionados-encabezado {
+  width: fit-content;
+  max-width: 100%;
+  margin-inline: auto;
+  padding: 17px 30px 18px;
+  background: rgba(16, 17, 21, 0.94);
+  border: 1px solid rgba(212, 175, 55, 0.3);
+  border-radius: 5px;
+}
+.detalle-relacionados .detalle-relacionados-encabezado .luxury-title {
+  color: #fff4df;
+  text-shadow: none;
+  margin: 6px 0 0;
+}
+.detalle-relacionados .detalle-relacionados-encabezado > span {
+  color: #e5bf66;
+}
+@media (max-width: 575.98px) {
+  .detalle-relacionados .detalle-relacionados-encabezado {
+    padding: 15px 18px;
+  }
+}
+
+/* La misma proporción de fotografía en catálogo, ofertas y relacionados.
+   Se sustituyen los tamaños circulares heredados de las grillas por ID. */
+.tarjeta-producto-uniforme .producto-foto-cuadrada {
+  position: relative;
+  width: 100% !important;
+  max-width: 100% !important;
+  height: auto !important;
+  min-height: 0 !important;
+  aspect-ratio: 1 / 1;
+  flex: 0 0 auto;
+  margin: 0 !important;
+  padding: 0 !important;
+  border-radius: 0 !important;
+  overflow: hidden;
+  box-shadow: none !important;
+}
+.tarjeta-producto-uniforme .producto-foto-cuadrada > img,
+.tarjeta-producto-uniforme
+  .producto-foto-cuadrada
+  > .imagen-producto-pendiente {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: contain !important;
+  object-position: center;
+  border-radius: 0 !important;
+}
