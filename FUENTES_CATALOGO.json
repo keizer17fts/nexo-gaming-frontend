@@ -1,0 +1,306 @@
+{
+  "nota": "Fotografías y especificaciones del fabricante. Precios y existencias ficticios para demostración académica; sin afiliación comercial.",
+  "productos": [
+    {
+      "codigo": "NX-G305-01",
+      "nombre": "G305 Blanco",
+      "marca": "Logitech G",
+      "modelo": "G305",
+      "color": "Blanco",
+      "colorHex": "#f4f4f4",
+      "precio": 39990,
+      "stock": 6,
+      "stockCritico": 2,
+      "categoria": "mouse",
+      "imagen": "/productos/g305-1-1.png",
+      "galeria": [
+        "/productos/g305-1-1.png"
+      ],
+      "especificaciones": {
+        "Conexión": "LIGHTSPEED USB",
+        "Sensor": "HERO",
+        "Resolución": "200–12.000 DPI",
+        "Alimentación": "Una pila AA",
+        "Botones": "6"
+      },
+      "fuente": "https://www.logitechg.com/en-us/shop/p/g305-lightspeed-wireless-gaming-mouse",
+      "descripcion": "G305 en color blanco. Conexión: LIGHTSPEED USB. Sensor: HERO. Resolución: 200–12.000 DPI. Alimentación: Una pila AA. Botones: 6."
+    },
+    {
+      "codigo": "NX-G305-02",
+      "nombre": "G305 Negro",
+      "marca": "Logitech G",
+      "modelo": "G305",
+      "color": "Negro",
+      "colorHex": "#25272b",
+      "precio": 39990,
+      "stock": 7,
+      "stockCritico": 2,
+      "categoria": "mouse",
+      "imagen": "/productos/g305-2-1.png",
+      "galeria": [
+        "/productos/g305-2-1.png"
+      ],
+      "especificaciones": {
+        "Conexión": "LIGHTSPEED USB",
+        "Sensor": "HERO",
+        "Resolución": "200–12.000 DPI",
+        "Alimentación": "Una pila AA",
+        "Botones": "6"
+      },
+      "fuente": "https://www.logitechg.com/en-us/shop/p/g305-lightspeed-wireless-gaming-mouse",
+      "descripcion": "G305 en color negro. Conexión: LIGHTSPEED USB. Sensor: HERO. Resolución: 200–12.000 DPI. Alimentación: Una pila AA. Botones: 6."
+    },
+    {
+      "codigo": "NX-G305-03",
+      "nombre": "G305 Azul",
+      "marca": "Logitech G",
+      "modelo": "G305",
+      "color": "Azul",
+      "colorHex": "#47a2ee",
+      "precio": 39990,
+      "stock": 8,
+      "stockCritico": 2,
+      "categoria": "mouse",
+      "imagen": "/productos/g305-3-1.png",
+      "galeria": [
+        "/productos/g305-3-1.png"
+      ],
+      "especificaciones": {
+        "Conexión": "LIGHTSPEED USB",
+        "Sensor": "HERO",
+        "Resolución": "200–12.000 DPI",
+        "Alimentación": "Una pila AA",
+        "Botones": "6"
+      },
+      "fuente": "https://www.logitechg.com/en-us/shop/p/g305-lightspeed-wireless-gaming-mouse",
+      "descripcion": "G305 en color azul. Conexión: LIGHTSPEED USB. Sensor: HERO. Resolución: 200–12.000 DPI. Alimentación: Una pila AA. Botones: 6."
+    },
+    {
+      "codigo": "NX-G305-04",
+      "nombre": "G305 Menta",
+      "marca": "Logitech G",
+      "modelo": "G305",
+      "color": "Menta",
+      "colorHex": "#8fd9b8",
+      "precio": 39990,
+      "stock": 9,
+      "stockCritico": 2,
+      "categoria": "mouse",
+      "imagen": "/productos/g305-4-1.png",
+      "galeria": [
+        "/productos/g305-4-1.png"
+      ],
+      "especificaciones": {
+        "Conexión": "LIGHTSPEED USB",
+        "Sensor": "HERO",
+        "Resolución": "200–12.000 DPI",
+        "Alimentación": "Una pila AA",
+        "Botones": "6"
+      },
+      "fuente": "https://www.logitechg.com/en-us/shop/p/g305-lightspeed-wireless-gaming-mouse",
+      "descripcion": "G305 en color menta. Conexión: LIGHTSPEED USB. Sensor: HERO. Resolución: 200–12.000 DPI. Alimentación: Una pila AA. Botones: 6."
+    },
+    {
+      "codigo": "NX-G305-05",
+      "nombre": "G305 Lila",
+      "marca": "Logitech G",
+      "modelo": "G305",
+      "color": "Lila",
+      "colorHex": "#bca8e6",
+      "precio": 39990,
+      "stock": 0,
+      "stockCritico": 2,
+      "categoria": "mouse",
+      "imagen": "/productos/g305-5-1.png",
+      "galeria": [
+        "/productos/g305-5-1.png"
+      ],
+      "especificaciones": {
+        "Conexión": "LIGHTSPEED USB",
+        "Sensor": "HERO",
+        "Resolución": "200–12.000 DPI",
+        "Alimentación": "Una pila AA",
+        "Botones": "6"
+      },
+      "fuente": "https://www.logitechg.com/en-us/shop/p/g305-lightspeed-wireless-gaming-mouse",
+      "descripcion": "G305 en color lila. Conexión: LIGHTSPEED USB. Sensor: HERO. Resolución: 200–12.000 DPI. Alimentación: Una pila AA. Botones: 6."
+    },
+    {
+      "codigo": "NX-G733-06",
+      "nombre": "G733 Negro",
+      "marca": "Logitech G",
+      "modelo": "G733",
+      "color": "Negro",
+      "colorHex": "#25272b",
+      "precio": 119990,
+      "stock": 11,
+      "stockCritico": 2,
+      "categoria": "audio",
+      "imagen": "/productos/g733-6-1.png",
+      "galeria": [
+        "/productos/g733-6-1.png",
+        "/productos/g733-6-2.png",
+        "/productos/g733-6-3.png"
+      ],
+      "especificaciones": {
+        "Conexión": "LIGHTSPEED USB",
+        "Iluminación": "LIGHTSYNC RGB",
+        "Micrófono": "Extraíble",
+        "Diadema": "Suspensión"
+      },
+      "fuente": "https://www.logitechg.com/en-us/shop/p/g733-rgb-wireless-headset",
+      "descripcion": "G733 en color negro. Conexión: LIGHTSPEED USB. Iluminación: LIGHTSYNC RGB. Micrófono: Extraíble. Diadema: Suspensión."
+    },
+    {
+      "codigo": "NX-G733-07",
+      "nombre": "G733 Blanco",
+      "marca": "Logitech G",
+      "modelo": "G733",
+      "color": "Blanco",
+      "colorHex": "#f4f4f4",
+      "precio": 119990,
+      "stock": 12,
+      "stockCritico": 2,
+      "categoria": "audio",
+      "imagen": "/productos/g733-7-1.png",
+      "galeria": [
+        "/productos/g733-7-1.png",
+        "/productos/g733-7-2.png",
+        "/productos/g733-7-3.png"
+      ],
+      "especificaciones": {
+        "Conexión": "LIGHTSPEED USB",
+        "Iluminación": "LIGHTSYNC RGB",
+        "Micrófono": "Extraíble",
+        "Diadema": "Suspensión"
+      },
+      "fuente": "https://www.logitechg.com/en-us/shop/p/g733-rgb-wireless-headset",
+      "descripcion": "G733 en color blanco. Conexión: LIGHTSPEED USB. Iluminación: LIGHTSYNC RGB. Micrófono: Extraíble. Diadema: Suspensión."
+    },
+    {
+      "codigo": "NX-G733-08",
+      "nombre": "G733 Azul",
+      "marca": "Logitech G",
+      "modelo": "G733",
+      "color": "Azul",
+      "colorHex": "#47a2ee",
+      "precio": 119990,
+      "stock": 13,
+      "stockCritico": 2,
+      "categoria": "audio",
+      "imagen": "/productos/g733-8-1.png",
+      "galeria": [
+        "/productos/g733-8-1.png",
+        "/productos/g733-8-2.png",
+        "/productos/g733-8-3.png"
+      ],
+      "especificaciones": {
+        "Conexión": "LIGHTSPEED USB",
+        "Iluminación": "LIGHTSYNC RGB",
+        "Micrófono": "Extraíble",
+        "Diadema": "Suspensión"
+      },
+      "fuente": "https://www.logitechg.com/en-us/shop/p/g733-rgb-wireless-headset",
+      "descripcion": "G733 en color azul. Conexión: LIGHTSPEED USB. Iluminación: LIGHTSYNC RGB. Micrófono: Extraíble. Diadema: Suspensión."
+    },
+    {
+      "codigo": "NX-G733-09",
+      "nombre": "G733 Lila",
+      "marca": "Logitech G",
+      "modelo": "G733",
+      "color": "Lila",
+      "colorHex": "#bca8e6",
+      "precio": 119990,
+      "stock": 14,
+      "stockCritico": 2,
+      "categoria": "audio",
+      "imagen": "/productos/g733-9-1.png",
+      "galeria": [
+        "/productos/g733-9-1.png",
+        "/productos/g733-9-2.png",
+        "/productos/g733-9-3.png"
+      ],
+      "especificaciones": {
+        "Conexión": "LIGHTSPEED USB",
+        "Iluminación": "LIGHTSYNC RGB",
+        "Micrófono": "Extraíble",
+        "Diadema": "Suspensión"
+      },
+      "fuente": "https://www.logitechg.com/en-us/shop/p/g733-rgb-wireless-headset",
+      "descripcion": "G733 en color lila. Conexión: LIGHTSPEED USB. Iluminación: LIGHTSYNC RGB. Micrófono: Extraíble. Diadema: Suspensión."
+    },
+    {
+      "codigo": "NX-G435-10",
+      "nombre": "G435 Negro y amarillo",
+      "marca": "Logitech G",
+      "modelo": "G435",
+      "color": "Negro y amarillo",
+      "colorHex": "#24262b",
+      "precio": 59990,
+      "stock": 15,
+      "stockCritico": 2,
+      "categoria": "audio",
+      "imagen": "/productos/g435-10-1.png",
+      "galeria": [
+        "/productos/g435-10-1.png"
+      ],
+      "especificaciones": {
+        "Conexión": "LIGHTSPEED y Bluetooth",
+        "Peso": "165 g",
+        "Micrófonos": "Integrados"
+      },
+      "fuente": "https://www.logitechg.com/en-us/shop/p/g435-wireless-bluetooth-gaming-headset",
+      "descripcion": "G435 en color negro y amarillo. Conexión: LIGHTSPEED y Bluetooth. Peso: 165 g. Micrófonos: Integrados."
+    },
+    {
+      "codigo": "NX-C3 PRO-11",
+      "nombre": "C3 PRO Negro y rojo",
+      "marca": "Keychron",
+      "modelo": "C3 PRO",
+      "color": "Negro y rojo",
+      "colorHex": "#28292c",
+      "precio": 54990,
+      "stock": 16,
+      "stockCritico": 2,
+      "categoria": "teclados",
+      "imagen": "/productos/c3 pro-11-1.jpg",
+      "galeria": [
+        "/productos/c3 pro-11-1.jpg"
+      ],
+      "especificaciones": {
+        "Formato": "TKL 80% ANSI",
+        "Conexión": "USB con cable",
+        "Switches": "Red",
+        "Iluminación": "Roja",
+        "Configuración": "QMK / VIA"
+      },
+      "fuente": "https://www.keychron.com/products/keychron-c3-pro-qmk-via-wired-mechanical-keyboard",
+      "descripcion": "C3 PRO en color negro y rojo. Formato: TKL 80% ANSI. Conexión: USB con cable. Switches: Red. Iluminación: Roja. Configuración: QMK / VIA."
+    },
+    {
+      "codigo": "NX-G240-12",
+      "nombre": "G240 Negro",
+      "marca": "Logitech G",
+      "modelo": "G240",
+      "color": "Negro",
+      "colorHex": "#25272b",
+      "precio": 14990,
+      "stock": 17,
+      "stockCritico": 2,
+      "categoria": "mousepads",
+      "imagen": "/productos/g240-12-1.png",
+      "galeria": [
+        "/productos/g240-12-1.png",
+        "/productos/g240-12-2.png"
+      ],
+      "especificaciones": {
+        "Superficie": "Tela",
+        "Base": "Goma",
+        "Formato": "Flexible"
+      },
+      "fuente": "https://www.logitechg.com/en-us/shop/p/g240-cloth-gaming-mouse-pad",
+      "descripcion": "G240 en color negro. Superficie: Tela. Base: Goma. Formato: Flexible."
+    }
+  ]
+}
