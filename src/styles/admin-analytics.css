@@ -32,7 +32,7 @@
   min-width: 24px;
   display: flex;
   align-items: end;
-  background: rgba(255, 255, 255, 0.035);
+  background: #e7eef8;
   border-radius: 6px 6px 0 0;
 }
 .lux-chart-bar-fill {
@@ -43,7 +43,7 @@
 }
 .lux-chart-ranking-track {
   height: 9px;
-  background: rgba(255, 255, 255, 0.08);
+  background: #e7eef8;
   border-radius: 10px;
   overflow: hidden;
 }
@@ -136,7 +136,7 @@
   box-shadow: 0 0 0 1px rgba(236, 220, 187, 0.13);
 }
 .lux-chart-donut > div {
-  background: #14161c;
+  background: #fff;
 }
 .lux-chart-dot {
   min-width: 13px;
@@ -145,13 +145,13 @@
 }
 .lux-chart-legend .d-flex {
   padding: 6px 0;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+  border-bottom: 1px solid #dce4f0;
 }
 .lux-chart-bars {
   min-height: 265px;
 }
 .lux-chart-bar-fill {
-  background: linear-gradient(180deg, #d2b577, #8f6a38);
+  background: linear-gradient(180deg, #60a5fa, #2563eb);
 }
 .lux-chart-bar-track {
   width: min(72%, 82px);

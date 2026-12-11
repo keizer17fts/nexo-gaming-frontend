@@ -42,14 +42,13 @@ export default function Contacto() {
         </div>
         <div className="row g-5">
           <div className="col-lg-5">
-            <h2 className="h3 mb-4">Hablemos de aromas</h2>
+            <h2 className="h3 mb-4">Hablemos de tu setup</h2>
             <p className="text-secondary">
-              Nuestro equipo puede orientarte para encontrar el producto que
-              mejor te representa.
+              Nuestro equipo puede ayudarte a elegir periféricos y resolver dudas sobre tus pedidos.
             </p>
             <div className="border-top border-secondary border-opacity-25 py-3">
               <i className="bi bi-envelope text-gold-light me-2" />{" "}
-              hola@luxury.cl
+              <a href="mailto:nexogamingcl@gmail.com">nexogamingcl@gmail.com</a>
             </div>
             <div className="border-top border-secondary border-opacity-25 py-3">
               <i className="bi bi-clock text-gold-light me-2" /> Lunes a

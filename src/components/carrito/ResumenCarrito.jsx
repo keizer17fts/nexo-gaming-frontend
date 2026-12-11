@@ -38,7 +38,7 @@ export default function ResumenCarrito({ onFinalizar }) {
             type="text"
             id="cuponInput"
             className="form-control form-luxury"
-            placeholder="Ej: LUXURY10"
+            placeholder="Ej: BIENVENIDO15"
             value={codigo}
             onChange={(e) => setCodigo(e.target.value)}
           />

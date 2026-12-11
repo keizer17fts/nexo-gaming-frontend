@@ -28,7 +28,7 @@ export default function ListaWishlist({ productos }) {
   if (guardados.length === 0) return <WishlistVacia />;
 
   return (
-    <div className="row g-4 justify-content-center">
+    <div className="nexo-wishlist-grid">
       {guardados.map((p) => (
         <TarjetaProducto key={p.id} producto={p} />
       ))}

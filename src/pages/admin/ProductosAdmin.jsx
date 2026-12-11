@@ -244,7 +244,7 @@ export default function ProductosAdmin() {
                           <div className="fw-semibold">
                             {p.nombre}
                             <small className="d-block text-secondary">
-                              {p.marca || "Sin marca"} · {p.ml || "—"} ml
+                              {p.marca || "Sin marca"}{p.color ? ` · ${p.color}` : ""}
                             </small>
                           </div>
                         </div>
@@ -255,7 +255,7 @@ export default function ProductosAdmin() {
                       <td className="text-end">{p.stock ?? 0}</td>
                       <td>
                         <span
-                          className={`admin-status ${Number(p.stock || 0) <= Number(p.stockCritico ?? 2) ? "critico" : "pagada"}`}
+                          className={`admin-status ${Number(p.stock || 0) <= Number(p.stockCritico ?? 2) ? "critico" : "disponible"}`}
                         >
                           {Number(p.stock || 0) <= Number(p.stockCritico ?? 2)
                             ? "Crítico"

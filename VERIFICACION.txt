@@ -28,3 +28,8 @@ No se certificó JDK 25. Los importes siguen siendo enteros CLP.
 Los precios, stock inicial y pagos son de demostración.
 Los documentos ERS, manual y anexos de evaluación no se actualizaron aquí.
 No interpretar estas pruebas como certificación total de la pauta.
+
+
+Correcciones de interfaz y marca Nexo Gaming (11/12/2026)
+Validacion realizada: 112 archivos JS/JSX transpilados sin diagnosticos; 5 pruebas de comportamiento con React y JSDOM (menu y logout de los tres roles, wishlist, contacto); CSS comprobado en Chromium con contrastes de 5.5:1 a 15.73:1 en los 12 elementos examinados y tarjeta responsive a 320, 390, 768 y 1440 px. No se pudo ejecutar el build Vite completo por falta del binario Rolldown para Linux; instalar dependencias en el equipo Windows y ejecutar npm run build y npm run test:run.
+Los archivos .env originales no se incluyen: conservar los propios al actualizar el repositorio.

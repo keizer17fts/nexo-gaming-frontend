@@ -294,7 +294,7 @@ export default function CuponesAdmin() {
                       <td>{c.vigenteHasta || "Sin límite"}</td>
                       <td>
                         <span
-                          className={`admin-status ${c.activo ? "pagada" : "pendiente"}`}
+                          className={`admin-status ${c.activo ? "activo" : "inactivo"}`}
                         >
                           {c.activo ? "Activo" : "Inactivo"}
                         </span>

@@ -27,18 +27,19 @@ export function AuthProvider({ children }) {
 
   useEffect(() => {
     if (!usuario?.accessToken) return;
+    let activo = true;
     const timer = setTimeout(
       () => {
         usuariosService
           .renovar(usuario.accessToken)
-          .then(setUsuario)
+          .then((datos) => { if (activo) setUsuario(datos); })
           .catch((e) => {
-            if ([401, 403, 404].includes(e.status)) setUsuario(null);
+            if (activo && [401, 403, 404].includes(e.status)) setUsuario(null);
           });
       },
       30 * 60 * 1000,
     );
-    return () => clearTimeout(timer);
+    return () => { activo = false; clearTimeout(timer); };
   }, [usuario?.accessToken, setUsuario]);
 
   // Lanza ErrorAuth { campo: "correo" | "password" } si las credenciales fallan:

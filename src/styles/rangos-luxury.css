@@ -1,5 +1,5 @@
 .rango-precio-input {
-  accent-color: #c8a65a;
+  accent-color: #2563eb;
   cursor: pointer;
 }
 .rango-precio-input:disabled {
@@ -10,7 +10,7 @@
   font-variant-numeric: tabular-nums;
 }
 input.admin-input[type="date"] {
-  color-scheme: dark;
+  color-scheme: light;
 }
 
 /* Un solo carril para los límites de precio; los dos extremos se pueden mover. */
@@ -28,7 +28,7 @@ input.admin-input[type="date"] {
   top: 14px;
   height: 4px;
   border-radius: 3px;
-  background: #696969;
+  background: #c9d5e5;
   pointer-events: none;
 }
 .rango-precio-doble__seleccion {
@@ -38,7 +38,7 @@ input.admin-input[type="date"] {
   top: 0;
   bottom: 0;
   border-radius: 3px;
-  background: #c8a65a;
+  background: #2563eb;
 }
 .rango-precio-doble input[type="range"] {
   position: absolute;
@@ -75,8 +75,8 @@ input.admin-input[type="date"] {
   height: 18px;
   margin-top: -7px;
   border-radius: 50%;
-  border: 2px solid #c8a65a;
-  background: #c8a65a;
+  border: 2px solid #2563eb;
+  background: #2563eb;
   cursor: grab;
 }
 .rango-precio-doble input[type="range"]::-moz-range-thumb {
@@ -84,8 +84,8 @@ input.admin-input[type="date"] {
   width: 16px;
   height: 16px;
   border-radius: 50%;
-  border: 2px solid #c8a65a;
-  background: #c8a65a;
+  border: 2px solid #2563eb;
+  background: #2563eb;
   cursor: grab;
 }
 .rango-precio-doble input[type="range"]:focus-visible::-webkit-slider-thumb {

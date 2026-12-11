@@ -517,7 +517,7 @@ export default function Checkout() {
                     id="cupon-pago"
                     className="form-control form-luxury"
                     type="text"
-                    placeholder="Ej: LUXURY10"
+                    placeholder="Ej: BIENVENIDO15"
                     value={cupon || codigoCupon}
                     disabled={Boolean(cupon) || procesando || validandoCupon}
                     onChange={(e) => {

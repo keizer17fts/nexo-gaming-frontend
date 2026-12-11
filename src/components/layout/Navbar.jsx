@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { useCarrito } from "../../context/CarritoContext";
 import { useWishlist } from "../../context/WishlistContext";
@@ -9,7 +9,25 @@ export default function Navbar() {
   const navigate = useNavigate();
   const { cantidad } = useCarrito();
   const wish = useWishlist();
-  const { usuario } = useAuth();
+  const { usuario, cerrarSesion } = useAuth();
+  const [cuentaAbierta, setCuentaAbierta] = useState(false);
+  const cuentaRef = useRef(null);
+  const botonCuenta = useRef(null);
+  const panel = usuario?.tipo === "Cliente" ? "/mi-cuenta" : "/admin";
+
+  useEffect(() => {
+    const cerrarFuera = (event) => {
+      if (!cuentaRef.current?.contains(event.target)) setCuentaAbierta(false);
+    };
+    document.addEventListener("pointerdown", cerrarFuera);
+    return () => document.removeEventListener("pointerdown", cerrarFuera);
+  }, []);
+
+  function salir() {
+    setCuentaAbierta(false);
+    cerrarSesion();
+    navigate("/", { replace: true });
+  }
   return (
     <>
       <div className="nexo-strip">Tu próximo setup empieza aquí</div>
@@ -39,18 +57,54 @@ export default function Navbar() {
               <i className="bi bi-search" />
             </button>
           </form>
-          <Link
-            to={
-              usuario
-                ? usuario.tipo === "Cliente"
-                  ? "/mi-cuenta"
-                  : "/admin"
-                : "/login"
-            }
-            aria-label="Mi cuenta"
-          >
-            <i className="bi bi-person" />
-          </Link>
+          {usuario ? (
+            <div
+              className="nexo-account"
+              ref={cuentaRef}
+              onPointerEnter={(event) => {
+                if (event.pointerType === "mouse") setCuentaAbierta(true);
+              }}
+              onPointerLeave={() => {
+                if (!cuentaRef.current?.contains(document.activeElement)) setCuentaAbierta(false);
+              }}
+              onBlur={(event) => {
+                if (!event.currentTarget.contains(event.relatedTarget)) setCuentaAbierta(false);
+              }}
+              onKeyDown={(event) => {
+                if (event.key === "Escape") {
+                  setCuentaAbierta(false);
+                  botonCuenta.current?.focus();
+                }
+              }}
+            >
+              <button
+                ref={botonCuenta}
+                type="button"
+                className="nexo-account-trigger"
+                aria-label="Mi cuenta"
+                aria-expanded={cuentaAbierta}
+                aria-controls="nexo-menu-cuenta"
+                onClick={() => setCuentaAbierta(true)}
+              >
+                <i className="bi bi-person" aria-hidden="true" />
+              </button>
+              {cuentaAbierta && (
+                <div className="nexo-account-menu" id="nexo-menu-cuenta">
+                  <p>{usuario.nombre || usuario.correo}</p>
+                  <Link to={panel} onClick={() => setCuentaAbierta(false)}>
+                    <i className="bi bi-grid" aria-hidden="true" /> Ingresar a panel
+                  </Link>
+                  <button type="button" onClick={salir}>
+                    <i className="bi bi-box-arrow-right" aria-hidden="true" /> Cerrar sesión
+                  </button>
+                </div>
+              )}
+            </div>
+          ) : (
+            <Link to="/login" aria-label="Mi cuenta">
+              <i className="bi bi-person" aria-hidden="true" />
+            </Link>
+          )}
           <Link to="/wishlist" aria-label="Favoritos">
             <i className="bi bi-heart" />
             <small>{wish.cantidad}</small>

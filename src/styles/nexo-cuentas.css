@@ -1,0 +1,137 @@
+/* Nexo Gaming: superficies claras coherentes en tienda y paneles. */
+:root {
+  --bg-dark: #f4f7fb;
+  --card-bg: #fff;
+  --text-muted: #52627c;
+  --bs-body-color: #15233b;
+  --bs-body-bg: #fff;
+  --bs-secondary-color: #52627c;
+  --bs-border-color: #dce4f0;
+  --nexo-input-border: #aebdd0;
+  color-scheme: light;
+}
+.luxury-card, .admin-panel, .admin-profile-card, .admin-stat-card,
+.stat-card, .cart-item {
+  background: #fff !important;
+  color: var(--nexo-ink) !important;
+  border: 1px solid var(--nexo-line) !important;
+  border-radius: 12px;
+  box-shadow: 0 3px 14px #15233b0a;
+}
+.luxury-card:hover, .cart-item:hover {
+  transform: none;
+  border-color: var(--nexo-line) !important;
+  box-shadow: 0 3px 14px #15233b0a;
+}
+.luxury-card .luxury-title, .admin-page .luxury-title,
+.cart-item-name, .cart-item-qty .qty-value { color: var(--nexo-ink) !important; }
+.form-label, .form-label-luxury, .luxury-form .form-label,
+.luxury-card .form-label, .contacto-formulario .form-label,
+.admin-page label { color: #263b56 !important; font-weight: 600; opacity: 1; }
+.form-control, .form-luxury, .admin-input, .form-select,
+select.form-select, .form-select.form-luxury, .sort-select {
+  background-color: #fff !important;
+  color: var(--nexo-ink) !important;
+  border: 1px solid var(--nexo-input-border) !important;
+  border-radius: 7px;
+  min-height: 44px;
+}
+select.form-select, .form-select.form-luxury, .sort-select {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill='none' stroke='%23334b68' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.8' d='m2 5 6 6 6-6'/%3E%3C/svg%3E") !important;
+  padding-right: 2.6rem;
+}
+select.form-select option, .admin-input option, select option { background: #fff; color: var(--nexo-ink); }
+.form-control::placeholder, .form-luxury::placeholder,
+.admin-input::placeholder, .luxury-card .form-control::placeholder { color: #596b82; opacity: 1; }
+.form-control:focus, .form-luxury:focus, .form-select:focus,
+select.form-select:focus, .admin-input:focus, .luxury-card .form-control:focus {
+  background-color: #fff !important; color: var(--nexo-ink) !important;
+  border-color: #2563eb !important; box-shadow: 0 0 0 3px #2563eb24;
+}
+.form-control:disabled, .form-control[readonly], .form-select:disabled,
+select.form-select:disabled, .form-select.form-luxury:disabled {
+  background-color: #eef2f7 !important; color: #52627c !important; opacity: 1;
+}
+.form-control.is-invalid, .form-select.is-invalid, .form-luxury.is-invalid {
+  border-color: #b42318 !important;
+}
+.form-control.is-invalid:focus, .form-select.is-invalid:focus { box-shadow: 0 0 0 3px #b4231826; }
+.error, .invalid-feedback, .text-danger { color: #b42318 !important; }
+.text-success { color: #167443 !important; }
+.text-secondary, .text-muted, .auth-helper-text { color: #52627c !important; }
+.form-check-input { accent-color: #2563eb; }
+.form-check-input:checked { background-color: #2563eb; border-color: #2563eb; }
+.btn-outline-luxury, .btn-outline-light {
+  --bs-btn-color: #184daa; --bs-btn-border-color: #a9bedc;
+  --bs-btn-hover-color: #1748ad; --bs-btn-hover-bg: #eaf2ff;
+  --bs-btn-hover-border-color: #2563eb; --bs-btn-active-color: #fff;
+  --bs-btn-active-bg: #184daa; --bs-btn-active-border-color: #184daa;
+  color: #184daa; border-color: #a9bedc; border-radius: 7px;
+  text-transform: none; letter-spacing: normal;
+}
+.btn-outline-luxury:hover, .btn-outline-light:hover { color: #1748ad; background: #eaf2ff; border-color: #2563eb; }
+.btn-luxury { font-size: .9rem; font-weight: 600; }
+.btn-luxury:disabled { opacity: .65; }
+.admin-status {
+  color: #244a74; background: #eaf2ff; border: 1px solid #c9d9ee;
+  font-size: .78rem; font-weight: 650; padding: .3rem .65rem;
+}
+.admin-status.pagada, .admin-status.pagado, .admin-status.activo,
+.admin-status.disponible, .admin-status.completado, .admin-status.aprobado,
+.admin-status.entregado { color: #14663b; background: #e2f6e9; border-color: #b2e1c1; }
+.admin-status.critico, .admin-status.cancelado, .admin-status.rechazado,
+.admin-status.fallido, .admin-status.agotado { color: #a32225; background: #fde8e8; border-color: #f1b9bc; }
+.admin-status.pendiente, .admin-status.en-preparación { color: #805000; background: #fff2d6; border-color: #e8ce91; }
+.admin-status.inactivo { color: #43536a; background: #e9edf3; border-color: #c9d2df; }
+.admin-shell { background: #f4f7fb; }
+.admin-header .text-gold-light, .admin-header .text-secondary { color: #cbd9ed !important; }
+.admin-menu { background: #fff !important; border-color: var(--nexo-line); }
+.admin-menu-links > a { border-radius: 0 8px 8px 0; margin-right: .65rem; }
+.admin-menu-links > a:hover, .admin-menu-links > a.active { background: #e5efff !important; color: #1748ad !important; border-left-color: #2563eb; }
+.admin-menu a.logout-link { color: #b42318 !important; border-color: var(--nexo-line); }
+.admin-menu a.logout-link:hover { background: #fde8e8; }
+.admin-stat-card { min-height: 140px; }
+.admin-stat-card strong, .admin-avatar, .cart-item-subtotal, .cart-item-name { font-family: Arial, sans-serif; }
+.admin-stat-card strong { font-weight: 700; }
+.admin-stat-icon, .admin-avatar, .admin-role-pill { color: #184daa; background: #eaf2ff; border-color: #b9cef2; }
+.admin-role-pill { border-radius: 6px; font-weight: 600; }
+.admin-profile-card { overflow-wrap: anywhere; }
+.admin-table, .table-luxury { --bs-table-bg: #fff; --bs-table-color: #15233b; --bs-table-border-color: #dce4f0; --bs-table-hover-color: #15233b; --bs-table-hover-bg: #f0f5fc; }
+.admin-table thead th { color: #43536a; font-weight: 650; background: #f4f7fb; border-bottom-color: #dce4f0; }
+.admin-text-link:hover { color: #184daa; }
+.admin-stock-warning { color: #a32225; }
+.admin-input-addon { background: #eef3fa; color: #334b68; border-color: #aebdd0; }
+.admin-critical-list li { border-bottom-color: #dce4f0; }
+.account-page .account-menu { position: sticky; top: 16px; }
+.account-page .account-menu .nav-link { color: #334b68 !important; padding: .75rem .85rem; }
+.account-page .account-menu .nav-link:hover, .account-page .account-menu .nav-link.active { background: #e5efff; color: #184daa !important; font-weight: 600; }
+.account-page .account-menu .account-logout { color: #b42318 !important; }
+.account-page .account-stat { background: #f4f7fb; border-color: #dce4f0 !important; }
+.account-page .account-stat p { color: #184daa; font-weight: 700; }
+.nexo-wishlist-grid { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 22px; align-items: stretch; }
+.nexo-wishlist-grid .nexo-card { width: 100%; max-width: 330px; }
+.nexo-wishlist-grid .nexo-card img { max-height: 280px; }
+.cart-item-img { background: #f8faff; border-color: #dce4f0; }
+.cart-item-img img { object-fit: contain; }
+.cart-item-qty { border-color: #c9d5e5; }
+.cart-item-qty .qty-btn { color: #184daa; }
+.cart-item-qty .qty-btn:hover { background: #2563eb; color: #fff; }
+.cart-item-subtotal { color: #15233b; }
+.cart-item-remove { color: #b42318; }
+.imagen-producto-pendiente { background: #f4f7fb !important; color: #334b68 !important; border-color: #dce4f0; }
+.imagen-producto-pendiente > .bi, .imagen-producto-pendiente__marca,
+.imagen-producto-pendiente > strong, .imagen-producto-pendiente > small { color: #43536a; }
+.nexo-search input::placeholder { color: #bacbe5; opacity: 1; }
+.nexo-account { position: relative; display: flex; align-items: center; }
+.nexo-account-trigger { border: 0; padding: 5px; background: transparent; color: #fff; font-size: 24px; line-height: 1; }
+.nexo-account-menu { position: absolute; top: 100%; right: -12px; z-index: 1050; width: 240px; padding: 8px; background: #fff; color: #15233b; border: 1px solid #dce4f0; border-radius: 10px; box-shadow: 0 8px 28px #07142d30; }
+.nexo-account-menu p { margin: 0; padding: 10px 12px; font-weight: 600; overflow-wrap: anywhere; border-bottom: 1px solid #dce4f0; }
+.nexo-bar .nexo-account-menu a, .nexo-account-menu button { display: flex; align-items: center; gap: 10px; width: 100%; border: 0; background: transparent; text-align: left; padding: 11px 12px; color: #15233b; font-size: 14px; border-radius: 6px; text-decoration: none; }
+.nexo-bar .nexo-account-menu a:hover, .nexo-account-menu button:hover { background: #eaf2ff; }
+.nexo-account-menu button { color: #b42318; }
+@media (max-width: 991px) { .nexo-wishlist-grid { grid-template-columns: repeat(3,minmax(0,1fr)); } .account-page .account-menu { position: static; } }
+@media (max-width: 767px) { .nexo-wishlist-grid { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 12px; } .admin-menu { min-height: auto; } .admin-menu-links > a { margin-right: 0; border-radius: 6px; } }
+@media (max-width: 359px) { .nexo-wishlist-grid { grid-template-columns: 1fr; } }
+@media (max-width: 600px) {
+  .nexo-bar .nexo-account-menu { left: -100px; right: auto; width: min(220px, calc(100vw - 32px)); }
+}

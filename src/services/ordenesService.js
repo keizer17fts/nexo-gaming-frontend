@@ -11,6 +11,6 @@ export const ordenesService = {
   descargarBoleta: (id) =>
     descargarPdf(
       `/ordenes/${encodeURIComponent(id)}/boleta`,
-      `boleta-luxury-${id}.pdf`,
+      `boleta-nexo-gaming-${id}.pdf`,
     ),
 };

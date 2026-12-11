@@ -130,14 +130,14 @@ export default function PanelCliente() {
   const pagadas = ordenes.filter((o) => estadosConfirmados.includes(o.estado));
   const pedidos = seccion === "boletas" ? pagadas : ordenes;
   return (
-    <main className="container py-5">
+    <section className="container py-5 account-page">
       <p className="text-uppercase text-gold tracking-widest mb-2">
         Nexo Gaming
       </p>
       <h1 className="luxury-title mb-4">Mi cuenta</h1>
       <div className="row g-4">
         <aside className="col-lg-3">
-          <div className="luxury-card p-3 rounded-3">
+          <div className="luxury-card account-menu p-3 rounded-3">
             <p className="mb-1 fw-semibold">
               {usuario.nombre} {usuario.apellidos}
             </p>
@@ -152,7 +152,7 @@ export default function PanelCliente() {
                   end
                   to={`/mi-cuenta${ruta ? `/${ruta}` : ""}`}
                   className={({ isActive }) =>
-                    `nav-link rounded ${isActive ? "bg-secondary text-white" : "text-gold-light"}`
+                    `nav-link rounded ${isActive ? "active" : ""}`
                   }
                 >
                   <i className={`bi ${icono} me-2`} />
@@ -162,6 +162,10 @@ export default function PanelCliente() {
               <Link className="nav-link text-gold-light" to="/wishlist">
                 <i className="bi bi-heart me-2" />
                 Favoritos
+              </Link>
+              <Link className="nav-link account-logout" to="/logout">
+                <i className="bi bi-box-arrow-right me-2" />
+                Cerrar sesión
               </Link>
             </nav>
           </div>
@@ -187,13 +191,13 @@ export default function PanelCliente() {
                 ) : (
                   <div className="row g-3">
                     <div className="col-sm-6">
-                      <div className="border rounded p-3">
+                      <div className="account-stat border rounded p-3">
                         <span>Pedidos registrados</span>
                         <p className="fs-2 mb-0">{ordenes.length}</p>
                       </div>
                     </div>
                     <div className="col-sm-6">
-                      <div className="border rounded p-3">
+                      <div className="account-stat border rounded p-3">
                         <span>Compras pagadas</span>
                         <p className="fs-2 mb-0">{pagadas.length}</p>
                       </div>
@@ -497,6 +501,6 @@ export default function PanelCliente() {
           </div>
         </section>
       </div>
-    </main>
+    </section>
   );
 }

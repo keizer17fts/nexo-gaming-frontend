@@ -21,7 +21,7 @@ export default function LayoutAdmin() {
   const menu = menuParaUsuario(usuario);
 
   return (
-    <div className="d-flex flex-column min-vh-100">
+    <div className="admin-shell d-flex flex-column min-vh-100">
       <ScrollToTop />
       <header className="admin-header">
         <nav className="navbar navbar-dark py-3 border-bottom border-secondary border-opacity-25">
@@ -31,7 +31,7 @@ export default function LayoutAdmin() {
               to="/admin"
               aria-label="Nexo, inicio de administración"
             >
-              NEXO <span className="d-none d-sm-inline">ADMIN</span>
+              NEXO <span className="d-none d-sm-inline">{usuario?.tipo === "Vendedor" ? "VENTAS" : "ADMIN"}</span>
             </Link>
             <div className="d-flex align-items-center gap-2 gap-md-3">
               <div className="text-end d-none d-sm-block">
