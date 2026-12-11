@@ -97,7 +97,7 @@ export default function ReportesAdmin() {
     );
     const a = document.createElement("a");
     a.href = url;
-    a.download = "reporte-general-luxury.csv";
+    a.download = "reporte-general-nexo.csv";
     a.click();
     URL.revokeObjectURL(url);
   };
@@ -179,7 +179,7 @@ export default function ReportesAdmin() {
               {
                 label: "Productos en catálogo",
                 value: productos.length,
-                icon: "bi-droplet",
+                icon: "bi-controller",
               },
             ].map((x) => (
               <div className="col-6 col-xl-3" key={x.label}>

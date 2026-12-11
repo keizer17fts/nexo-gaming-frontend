@@ -11,7 +11,8 @@ const iconosMenu = {
   Usuarios: "bi-people",
   Cupones: "bi-ticket-perforated",
   Reportes: "bi-bar-chart-line",
-  Temporadas: "bi-gift",
+  Ofertas: "bi-percent",
+  Mensajes: "bi-envelope",
   Perfil: "bi-person-circle",
 };
 

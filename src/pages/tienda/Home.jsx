@@ -1,3 +1,4 @@
+import { articulos } from "../../data/blog";
 import { Link } from "react-router-dom";
 import { useRecurso } from "../../hooks/useRecurso";
 import { productosService } from "../../services/productosService";
@@ -8,7 +9,7 @@ export default function Home() {
     ...new Map(
       datos.filter((p) => p.stock > 0).map((p) => [p.modelo || p.id, p]),
     ).values(),
-  ].slice(0, 4);
+  ].slice(0, 8);
   return (
     <>
       <section className="nexo-hero">
@@ -61,6 +62,24 @@ export default function Home() {
             ))}
           </div>
         )}
+      </section>
+      <section className="nexo-wrap nexo-section">
+        <div className="nexo-section-heading">
+          <h2>Antes de elegir</h2>
+          <Link to="/blog">Todas las guías</Link>
+        </div>
+        <div className="nexo-editorial-grid">
+          {articulos.map((a) => (
+            <article key={a.slug}>
+              <img src={a.imagen} alt={a.categoria} />
+              <div>
+                <h3>{a.titulo}</h3>
+                <p>{a.resumen}</p>
+                <Link to={"/blog/" + a.slug}>Leer guía</Link>
+              </div>
+            </article>
+          ))}
+        </div>
       </section>
       <section className="nexo-callout">
         <div className="nexo-wrap">

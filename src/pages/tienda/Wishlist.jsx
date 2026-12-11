@@ -23,7 +23,7 @@ export default function Wishlist() {
         </span>
         <h1 className="display-5 luxury-title fst-italic mt-2">Wishlist</h1>
         <div className="gold-divider mx-auto my-3"></div>
-        <p className="text-gold-light fw-light">Fragancias guardadas</p>
+        <p className="text-gold-light fw-light">Productos guardados</p>
       </div>
 
       {hayGuardados && cargando && (

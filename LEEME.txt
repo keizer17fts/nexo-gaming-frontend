@@ -1,0 +1,51 @@
+NEXO GAMING — FRONTEND
+React, Vite y Bootstrap. Equipo: Felipe Gajardo, Matías Mendoza y Emilio Valenzuela.
+
+INICIAR EN WINDOWS
+1. Instala Node.js (verificado con Node 24) y abre PowerShell en esta carpeta.
+2. Ejecuta:
+   Copy-Item .env.example .env
+   npm.cmd ci
+   npm.cmd run dev
+3. Abre http://localhost:5173. El backend debe estar activo en 8080.
+Si .env ya existe, conserva tu configuración; no lo sobrescribas.
+
+CONFIGURACIÓN
+VITE_API_URL=http://localhost:8080/api/v1
+VITE_GOOGLE_CLIENT_ID=el mismo ID de cliente web que GOOGLE_CLIENT_ID en backend
+Para Google, registra http://localhost:5173 como origen JavaScript autorizado.
+Sin client ID, el acceso local sigue funcionando y el botón Google no se muestra.
+
+COMPROBACIONES
+npm.cmd run build
+npm.cmd run test:run
+npm.cmd run test:jasmine
+npm.cmd run coverage
+Jasmine/Karma requiere Google Chrome instalado. Si no se detecta:
+$env:CHROME_BIN="C:\Program Files\Google\Chrome\Application\chrome.exe"
+La cobertura se genera localmente; no se declara un porcentaje no medido.
+
+RECORRIDO
+Inicio → catálogo → detalle → color → carrito → checkout de demostración.
+Cada variante tiene un ID/SKU, imagen y stock propios. Las imágenes son cuadradas
+con object-fit: contain. El administrador puede crear variantes y exportar CSV
+respetando los filtros activos de productos y órdenes.
+El formulario Google no pide RUT ni contraseña local. Las cuentas se identifican
+por la identidad verificada en backend. Los favoritos se separan por cuenta.
+
+ARCHIVOS PRINCIPALES
+src/services/api.js: fetch, cabeceras, errores y lectura de JSON.
+src/services/productosService.js: operaciones REST de productos.
+src/hooks/useProducto.js: carga del detalle y estados de error.
+src/pages/tienda/DetalleProducto.jsx: variantes, galería, carrito y ficha técnica.
+src/pages/admin/ProductoForm.jsx: creación y edición de variantes.
+src/utils/csv.js: exportación con UTF-8, separador ; y neutralización de fórmulas.
+src/pages/tienda/Login.jsx: integración del botón Google.
+src/context/AuthContext.jsx: sesión y renovación del token válido.
+src/styles/nexo.css: identidad azul y blanca y diseño responsive.
+
+IMÁGENES Y DATOS
+public/brand contiene logo y banner generados para el proyecto.
+public/productos contiene imágenes de fabricantes. FUENTES_CATALOGO.json
+registra las fuentes. Precios y existencias son ficticios; pagos simulados.
+No subir .env, node_modules ni dist a GitHub.

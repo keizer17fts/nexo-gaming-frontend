@@ -87,7 +87,16 @@ export default function Navbar() {
               {t}
             </Link>
           ))}
-          <Link to="/contacto">Contacto</Link>
+          {[
+            ["/categorias", "Categorías"],
+            ["/ofertas", "Ofertas"],
+            ["/blog", "Guías"],
+            ["/contacto", "Contacto"],
+          ].map(([ruta, texto]) => (
+            <Link key={ruta} to={ruta} onClick={() => setAbierto(false)}>
+              {texto}
+            </Link>
+          ))}
         </nav>
       </div>
     </>

@@ -85,7 +85,7 @@ export function CarritoProvider({ children }) {
           return producto
             ? {
                 ...item,
-                precio: Number(producto.precio),
+                precio: Number(producto.precioFinal ?? producto.precio),
                 stock: Number(producto.stock),
                 nombre: producto.nombre,
                 marca: producto.marca,

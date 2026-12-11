@@ -27,9 +27,9 @@ export function filtrarCatalogo(
   );
   return r.sort((a, b) =>
     orden === "menor"
-      ? a.precio - b.precio
+      ? (a.precioFinal ?? a.precio) - (b.precioFinal ?? b.precio)
       : orden === "mayor"
-        ? b.precio - a.precio
+        ? (b.precioFinal ?? b.precio) - (a.precioFinal ?? a.precio)
         : a.nombre.localeCompare(b.nombre),
   );
 }

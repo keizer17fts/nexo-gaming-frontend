@@ -3,7 +3,7 @@ import { formatearPrecio } from "../../utils/formato";
 import { calcularAnalitica } from "../../utils/analitica";
 
 const colores = [
-  "#e4b75c",
+  "#2563eb",
   "#4f9b9b",
   "#b66b83",
   "#7d93c6",
@@ -131,14 +131,14 @@ export default function GraficosAnalitica({ ordenes = [], productos = [] }) {
             >
               <button
                 type="button"
-                className={`btn ${metrica === "ingresos" ? "btn-warning" : "btn-outline-light"}`}
+                className={`btn ${metrica === "ingresos" ? "btn-primary" : "btn-outline-light"}`}
                 onClick={() => setMetrica("ingresos")}
               >
                 Ingresos
               </button>
               <button
                 type="button"
-                className={`btn ${metrica === "pedidos" ? "btn-warning" : "btn-outline-light"}`}
+                className={`btn ${metrica === "pedidos" ? "btn-primary" : "btn-outline-light"}`}
                 onClick={() => setMetrica("pedidos")}
               >
                 Pedidos
@@ -161,7 +161,7 @@ export default function GraficosAnalitica({ ordenes = [], productos = [] }) {
       </div>
       <div className="col-12 col-xl-5">
         <section className="admin-panel h-100">
-          <h2 className="h4 luxury-title mb-3">Perfumes más vendidos</h2>
+          <h2 className="h4 luxury-title mb-3">Productos más vendidos</h2>
           <Ranking datos={info.ranking} />
         </section>
       </div>

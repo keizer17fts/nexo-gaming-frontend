@@ -6,5 +6,5 @@ export function productosDeCategoria(productos, categoriaId) {
 }
 
 export function textoFragancias(total) {
-  return `${total} ${total === 1 ? "fragancia" : "fragancias"}`;
+  return `${total} ${total === 1 ? "producto" : "productos"}`;
 }

@@ -25,6 +25,18 @@ export default function DetalleProductoAdmin() {
           <p>Color: {p.color}</p>
           <p>Precio: {clp(p.precio)}</p>
           <p>Stock: {p.stock}</p>
+          <p>Umbral crítico: {p.stockCritico ?? 2}</p>
+          <p>Categoría: {p.categoria}</p>
+          {p.stock <= (p.stockCritico ?? 2) && (
+            <p className="alert alert-warning">
+              Este producto requiere reposición.
+            </p>
+          )}
+          {p.descuentoOferta > 0 && (
+            <p>
+              Oferta vigente: {p.descuentoOferta}% — {clp(p.precioFinal)}
+            </p>
+          )}
           <p>{p.descripcion}</p>
           {esAdministrador && (
             <Link
@@ -36,6 +48,19 @@ export default function DetalleProductoAdmin() {
           )}
         </div>
       </div>
+      <section className="nexo-specs">
+        <h2>Ficha técnica</h2>
+        <p>{p.historia || p.descripcion}</p>
+        <dl>
+          {Object.entries(p.especificaciones || {}).map(([k, v]) => (
+            <div key={k}>
+              <dt>{k}</dt>
+              <dd>{String(v)}</dd>
+            </div>
+          ))}
+        </dl>
+        <Link to={"/productos/" + p.id}>Ver ficha en la tienda</Link>
+      </section>
     </section>
   );
 }

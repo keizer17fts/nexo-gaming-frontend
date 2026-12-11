@@ -49,6 +49,11 @@ const EditarUsuario = lazy(() => import("../pages/admin/EditarUsuario"));
 const HistorialCompras = lazy(() => import("../pages/admin/HistorialCompras"));
 const ReportesAdmin = lazy(() => import("../pages/admin/ReportesAdmin"));
 const CuponesAdmin = lazy(() => import("../pages/admin/CuponesAdmin"));
+const Blog = lazy(() => import("../pages/tienda/Blog"));
+const Categorias = lazy(() => import("../pages/tienda/Categorias"));
+const Ofertas = lazy(() => import("../pages/tienda/Ofertas"));
+const MensajesAdmin = lazy(() => import("../pages/admin/MensajesAdmin"));
+const OfertasAdmin = lazy(() => import("../pages/admin/OfertasAdmin"));
 const PanelCliente = lazy(() => import("../pages/tienda/PanelCliente"));
 
 // Mapa de rutas del proyecto (Figura 2 de las instrucciones: tienda + administrador).
@@ -71,6 +76,10 @@ export default function AppRoutes() {
         {/* ---------- Tienda ---------- */}
         <Route element={<LayoutTienda />}>
           <Route index element={<Home />} />
+          <Route path="blog" element={<Blog />} />
+          <Route path="blog/:slug" element={<Blog />} />
+          <Route path="categorias" element={<Categorias />} />
+          <Route path="ofertas" element={<Ofertas />} />
           <Route path="productos" element={<Productos />} />
           <Route path="productos/:id" element={<DetalleProducto />} />
           <Route path="carrito" element={<Carrito />} />
@@ -134,6 +143,8 @@ export default function AppRoutes() {
                 element={<EditarCategoria />}
               />
               <Route path="cupones" element={<CuponesAdmin />} />
+              <Route path="ofertas" element={<OfertasAdmin />} />
+              <Route path="mensajes" element={<MensajesAdmin />} />
               <Route path="usuarios" element={<UsuariosAdmin />} />
               <Route path="usuarios/nuevo" element={<NuevoUsuario />} />
               <Route path="usuarios/:id" element={<DetalleUsuario />} />

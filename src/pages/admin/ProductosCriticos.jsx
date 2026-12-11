@@ -33,7 +33,7 @@ export default function ProductosCriticos() {
         <span className="admin-eyebrow">CONTROL DE INVENTARIO</span>
         <h1 className="luxury-title display-5">Productos críticos</h1>
         <p className="text-gold-light">
-          Fragancias que alcanzaron el umbral mínimo de stock y requieren
+          Productos que alcanzaron el umbral mínimo de stock y requieren
           reposición.
         </p>
       </div>

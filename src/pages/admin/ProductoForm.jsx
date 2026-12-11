@@ -145,6 +145,18 @@ export default function ProductoForm({ modo = "nuevo" }) {
                 required={required}
                 min={type === "number" ? 0 : undefined}
                 step={type === "number" ? 1 : undefined}
+                minLength={name === "codigo" ? 3 : undefined}
+                maxLength={
+                  {
+                    codigo: 30,
+                    nombre: 100,
+                    marca: 100,
+                    modelo: 80,
+                    color: 60,
+                    imagen: 500,
+                    fuente: 500,
+                  }[name]
+                }
                 value={form[name] ?? ""}
                 onChange={cambiar}
               />

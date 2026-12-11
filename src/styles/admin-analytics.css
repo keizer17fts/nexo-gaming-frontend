@@ -18,12 +18,12 @@
 }
 .lux-chart-bar-item small {
   font-size: 11px;
-  color: #c9ba9e;
+  color: #475569;
   white-space: nowrap;
 }
 .lux-chart-bar-number {
   font-size: 10px;
-  color: #e0c18a;
+  color: #1d4ed8;
   white-space: nowrap;
 }
 .lux-chart-bar-track {
@@ -37,7 +37,7 @@
 }
 .lux-chart-bar-fill {
   width: 100%;
-  background: linear-gradient(180deg, #e3c487, #987444);
+  background: linear-gradient(180deg, #60a5fa, #2563eb);
   border-radius: 5px 5px 0 0;
   transition: height 0.25s;
 }
@@ -49,7 +49,7 @@
 }
 .lux-chart-ranking-track > div {
   height: 100%;
-  background: linear-gradient(90deg, #9b7740, #e2c17f);
+  background: linear-gradient(90deg, #2563eb, #60a5fa);
   border-radius: 10px;
 }
 .lux-chart-category {
@@ -70,7 +70,7 @@
   width: 105px;
   height: 105px;
   border-radius: 50%;
-  background: #211e1a;
+  background: #f8fafc;
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -78,7 +78,7 @@
 }
 .lux-chart-donut strong {
   font-size: 26px;
-  color: #e0c18a;
+  color: #1d4ed8;
 }
 .lux-chart-donut small {
   font-size: 11px;
@@ -100,7 +100,7 @@
   gap: 10px;
 }
 .lux-inventory-stat {
-  border: 1px solid rgba(220, 187, 123, 0.25);
+  border: 1px solid #dbeafe;
   border-radius: 10px;
   padding: 16px 8px;
   text-align: center;
@@ -110,14 +110,14 @@
 }
 .lux-inventory-stat i {
   font-size: 20px;
-  color: #c8a65a;
+  color: #2563eb;
 }
 .lux-inventory-stat strong {
   font-size: 24px;
 }
 .lux-inventory-stat span {
   font-size: 11px;
-  color: #c9ba9e;
+  color: #475569;
 }
 @media (max-width: 500px) {
   .lux-inventory-stats {

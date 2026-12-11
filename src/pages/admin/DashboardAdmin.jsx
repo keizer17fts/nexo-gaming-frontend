@@ -72,11 +72,9 @@ export default function DashboardAdmin() {
     <section className="admin-page container-fluid py-2">
       <div className="d-flex flex-wrap justify-content-between align-items-end gap-3 mb-4">
         <div>
-          <span className="admin-eyebrow">LUXURY · ADMINISTRACIÓN</span>
+          <span className="admin-eyebrow">NEXO · ADMINISTRACIÓN</span>
           <h1 className="luxury-title display-5 mb-1">Dashboard</h1>
-          <p className="text-gold-light mb-0">
-            Resumen general de tu tienda.
-          </p>
+          <p className="text-gold-light mb-0">Resumen general de tu tienda.</p>
         </div>
         <Link to="/admin/ordenes" className="btn btn-luxury">
           <i className="bi bi-receipt me-2" />
@@ -150,7 +148,7 @@ export default function DashboardAdmin() {
             <div className="col-12 col-sm-6 col-xl-3">
               <article className="admin-stat-card">
                 <span className="admin-stat-icon">
-                  <i className="bi bi-droplet" />
+                  <i className="bi bi-controller" />
                 </span>
                 <p>Productos activos</p>
                 <strong>{datos.productos.length}</strong>

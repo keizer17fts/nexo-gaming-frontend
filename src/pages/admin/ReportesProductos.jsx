@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useState } from "react";
 import { Link } from "react-router-dom";
 import { productosService } from "../../services/productosService";
+import { exportarProductos } from "../../utils/csv";
 import { formatearPrecio } from "../../utils/formato";
 export default function ReportesProductos() {
   const [productos, setProductos] = useState([]);
@@ -17,7 +18,7 @@ export default function ReportesProductos() {
         setError("No fue posible generar el reporte. Verifica la API."),
       )
       .finally(() => setCargando(false));
-  }, []);
+  }, [recarga]);
   const datos = useMemo(() => {
     const categorias = {};
     productos.forEach((p) => {
@@ -29,43 +30,7 @@ export default function ReportesProductos() {
     });
     return Object.values(categorias).sort((a, b) => b.valor - a.valor);
   }, [productos]);
-  const exportar = () => {
-    const filas = [
-      [
-        "ID",
-        "SKU",
-        "Producto",
-        "Marca",
-        "Categoría",
-        "Precio CLP",
-        "Stock",
-        "Valor inventario",
-      ],
-      ...productos.map((p) => [
-        p.id,
-        p.codigo,
-        p.nombre,
-        p.marca,
-        p.categoria,
-        p.precio,
-        p.stock,
-        Number(p.precio || 0) * Number(p.stock || 0),
-      ]),
-    ];
-    const csv = filas
-      .map((f) =>
-        f.map((v) => `"${String(v ?? "").replaceAll('"', '""')}"`).join(","),
-      )
-      .join("\r\n");
-    const url = URL.createObjectURL(
-      new Blob(["\uFEFF", csv], { type: "text/csv;charset=utf-8;" }),
-    );
-    const a = document.createElement("a");
-    a.href = url;
-    a.download = "reporte-productos.csv";
-    a.click();
-    URL.revokeObjectURL(url);
-  };
+  const exportar = () => exportarProductos(productos);
   return (
     <section className="admin-page container-fluid py-2">
       <div className="d-flex justify-content-between align-items-end flex-wrap gap-3 mb-4">

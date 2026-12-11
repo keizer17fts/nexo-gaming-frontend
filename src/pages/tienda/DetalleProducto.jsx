@@ -6,6 +6,9 @@ import { productosService } from "../../services/productosService";
 import { useCarrito } from "../../context/CarritoContext";
 import { useWishlist } from "../../context/WishlistContext";
 import { variantesDe } from "../../utils/catalogoGamer";
+import ComplementosProducto, {
+  AvisoReposicion,
+} from "../../components/detalle/ComplementosProducto";
 import { clp } from "../../utils/formato";
 export default function DetalleProducto() {
   const { id } = useParams();
@@ -80,7 +83,15 @@ export default function DetalleProducto() {
           </p>
           <h1>{p.nombre}</h1>
           <p>{p.descripcion}</p>
-          <strong className="nexo-price">{clp(p.precio)}</strong>
+          {p.descuentoOferta > 0 && (
+            <p>
+              <del>{clp(p.precio)}</del>{" "}
+              <span className="nexo-discount">−{p.descuentoOferta}%</span>
+            </p>
+          )}
+          <strong className="nexo-price">
+            {clp(p.precioFinal ?? p.precio)}
+          </strong>
           <p>{p.stock > 0 ? p.stock + " unidades disponibles" : "Agotado"}</p>
           <h2 className="h6">Color: {p.color}</h2>
           <div className="nexo-variants">
@@ -137,6 +148,7 @@ export default function DetalleProducto() {
               ? "Quitar de favoritos"
               : "Agregar a favoritos"}
           </button>
+          {p.stock < 1 && <AvisoReposicion key={p.id} productoId={p.id} />}
           <p className="small mt-3">
             Compra de demostración. No se realizan cobros reales.
           </p>
@@ -159,6 +171,7 @@ export default function DetalleProducto() {
           </a>
         )}
       </section>
+      <ComplementosProducto producto={p} productos={datos} />
     </section>
   );
 }

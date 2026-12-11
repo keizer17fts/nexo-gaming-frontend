@@ -1,6 +1,7 @@
 import React, { act } from "react";
 import { createRoot } from "react-dom/client";
 import { MemoryRouter } from "react-router-dom";
+import { CarritoProvider } from "../src/context/CarritoContext";
 import { AuthProvider } from "../src/context/AuthContext";
 import { WishlistProvider } from "../src/context/WishlistContext";
 import TarjetaProducto from "../src/components/productos/TarjetaProducto";
@@ -30,9 +31,11 @@ describe("Tarjeta de producto", () => {
       root.render(
         <MemoryRouter>
           <AuthProvider>
-            <WishlistProvider>
-              <TarjetaProducto producto={producto} />
-            </WishlistProvider>
+            <CarritoProvider>
+              <WishlistProvider>
+                <TarjetaProducto producto={producto} />
+              </WishlistProvider>
+            </CarritoProvider>
           </AuthProvider>
         </MemoryRouter>,
       ),
@@ -46,6 +49,17 @@ describe("Tarjeta de producto", () => {
   it("indica cuando no hay existencias", () => {
     montar({ ...p, stock: 0 });
     expect(nodo.textContent).toContain("Agotado");
+  });
+  it("agrega la variante al carrito desde su tarjeta", () => {
+    montar();
+    const b = nodo.querySelector(".nexo-card-action button");
+    act(() => b.click());
+    expect(nodo.querySelector('[role="status"]').textContent).toContain(
+      "Agregado",
+    );
+    expect(JSON.parse(localStorage.getItem("nexo:carrito"))[0].productoId).toBe(
+      "2",
+    );
   });
   it("permite alternar favoritos", () => {
     montar();

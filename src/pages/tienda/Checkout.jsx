@@ -138,9 +138,7 @@ export default function Checkout() {
     e.preventDefault();
     setError("");
     if (!items.length) {
-      setError(
-        "Tu carrito está vacío. Agrega un producto antes de continuar.",
-      );
+      setError("Tu carrito está vacío. Agrega un producto antes de continuar.");
       return;
     }
     const nuevosErrores = validarCompra(datos, comunasDisponibles);
@@ -156,7 +154,9 @@ export default function Checkout() {
         items.map((i) => productosService.obtener(i.productoId)),
       );
       const cambioPrecio = items.some(
-        (i, index) => Number(i.precio) !== Number(actuales[index].precio),
+        (i, index) =>
+          Number(i.precio) !==
+          Number(actuales[index].precioFinal ?? actuales[index].precio),
       );
       const agotado = items.find(
         (i, index) => Number(actuales[index].stock) < Number(i.cantidad),

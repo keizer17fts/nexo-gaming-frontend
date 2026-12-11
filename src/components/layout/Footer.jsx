@@ -14,6 +14,9 @@ export default function Footer() {
         <div>
           <h2>Explora</h2>
           <Link to="/productos">Catálogo</Link>
+          <Link to="/categorias">Categorías</Link>
+          <Link to="/ofertas">Ofertas</Link>
+          <Link to="/blog">Guías</Link>
           <Link to="/nosotros">Nosotros</Link>
           <Link to="/contacto">Contacto</Link>
         </div>

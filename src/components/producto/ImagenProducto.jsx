@@ -4,7 +4,7 @@ import { useState } from "react";
 // La clave del componente se puede asociar al producto para reiniciar el error al cambiarlo.
 export default function ImagenProducto({
   src,
-  alt = "Perfume",
+  alt = "Producto",
   className = "",
   ...props
 }) {
@@ -19,9 +19,7 @@ export default function ImagenProducto({
         aria-label={`Imagen próximamente: ${alt}`}
       >
         <i className="bi bi-image" aria-hidden="true" />
-        <span className="imagen-producto-pendiente__marca">
-          LUXURY PERFUMERÍA
-        </span>
+        <span className="imagen-producto-pendiente__marca">NEXO GAMING</span>
         <strong>Imagen próximamente</strong>
         <small>Estamos preparando la fotografía de este producto.</small>
       </div>

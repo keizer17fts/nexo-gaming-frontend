@@ -47,7 +47,7 @@ export function agregarItem(items, producto, cantidad = 1) {
           nombre: producto.nombre,
           marca: producto.marca,
           imagen: producto.imagen,
-          precio: producto.precio,
+          precio: producto.precioFinal ?? producto.precio,
           cantidad: total,
           stock: producto.stock,
           stockCritico: producto.stockCritico ?? 0,
